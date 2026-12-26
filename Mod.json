@@ -1,0 +1,9 @@
+{
+  "geode": "6.0.0",
+  "gd": { "android": "2.2091" },
+  "id": "me.frame-windows",
+  "name": "Frame Windows",
+  "version": "v1.0.0",
+  "developer": "me",
+  "description": "Estimates cube frame windows for a level."
+}
