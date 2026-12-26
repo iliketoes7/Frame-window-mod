@@ -1,6 +1,6 @@
 {
-  "geode": "6.0.0",
-  "gd": { "android": "2.2091" },
+  "geode": "5.11.2",
+  "gd": { "android": "2.2081" },
   "id": "me.frame-windows",
   "name": "Frame Windows",
   "version": "v1.0.0",
